@@ -151,7 +151,7 @@ export const BalanceBeamGame: React.FC = () => {
         </div>
       </div>
 
-      <div className="flex space-x-4">
+      <div className="flex justify-between w-full">
         <Button
           onMouseDown={() => handleTiltStart('left')}
           onMouseUp={handleTiltEnd}
